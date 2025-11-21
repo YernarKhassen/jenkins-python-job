@@ -45,3 +45,10 @@ Log Out
     Sleep    2s
     Wait Until Element Is Visible    ${logInButton}    10s
 
+Add To Cart
+    Click Element    ${phone}
+    wait until page contains element     ${addToCartButton}    timeout=80      error=addToCartButtonNotFound
+    Click Element    ${addToCartButton}
+    Sleep    3s
+    Alert Should Be Present    Product added.
+

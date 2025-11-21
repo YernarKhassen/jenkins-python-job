@@ -1,140 +1,154 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Rebot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-11-21T12:03:07.569969" rpa="false" schemaversion="5">
-<suite id="s1" name="Tests" source="/Users/nb0001916/PycharmProjects/YernarProject/tests">
-<suite id="s1-s1" name="Log In" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/log_in.robot">
-<test id="s1-s1-t1" name="LOG IN TEST" line="6">
+<robot generator="Robot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-11-21T16:10:09.819994" rpa="false" schemaversion="5">
+<suite id="s1" name="Add To Cart" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/add_to_cart.robot">
+<test id="s1-t1" name="ADD TO CART TEST" line="6">
 <kw name="Start Browser" owner="resources">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2025-11-21T12:01:27.860794" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
-<msg time="2025-11-21T12:01:27.915003" level="INFO">Cannot capture screenshot because no browser is open.</msg>
-<msg time="2025-11-21T12:01:27.915204" level="FAIL">AttributeError: 'WebDriver' object has no attribute 'session_id'</msg>
+<msg time="2025-11-21T16:10:09.866727" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
 <arg>${baseUrl}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="FAIL" start="2025-11-21T12:01:27.860663" elapsed="0.056037">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+<status status="PASS" start="2025-11-21T16:10:09.866648" elapsed="2.769504"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2025-11-21T12:01:27.916928" elapsed="0.000027"/>
+<status status="PASS" start="2025-11-21T16:10:12.636414" elapsed="0.579179"/>
 </kw>
-<status status="FAIL" start="2025-11-21T12:01:27.860355" elapsed="0.056662">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+<status status="PASS" start="2025-11-21T16:10:09.866399" elapsed="3.349653"/>
 </kw>
 <kw name="Log in" owner="resources">
-<status status="NOT RUN" start="2025-11-21T12:01:27.917118" elapsed="0.000024"/>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${logInButton}</arg>
+<arg>timeout=80</arg>
+<arg>error=logInButtonNotFound</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-21T16:10:13.217408" elapsed="0.017932"/>
 </kw>
-<status status="FAIL" start="2025-11-21T12:01:27.859948" elapsed="0.057265">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T16:10:14.237616" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T16:10:13.235664" elapsed="1.002104"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-21T16:10:14.238299" level="INFO">Clicking element '//*[@id="login2"]'.</msg>
+<arg>${logInButton}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-21T16:10:14.237996" elapsed="0.085375"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${loginUsernameField}</arg>
+<arg>timeout=80</arg>
+<arg>error=logInButtonNotFound</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-21T16:10:14.323566" elapsed="0.002391"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T16:10:15.327528" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T16:10:14.326131" elapsed="1.002740"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-21T16:10:15.330995" level="INFO">Typing text 'YernarReal' into text field '//*[@id="loginusername"]'.</msg>
+<arg>${loginUsernameField}</arg>
+<arg>${login_yernar}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-21T16:10:15.330351" elapsed="0.029469"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-11-21T16:10:15.360349" level="INFO">Typing password into text field '//*[@id="loginpassword"]'.</msg>
+<msg time="2025-11-21T16:10:15.364322" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${loginPasswordField}</arg>
+<arg>${password_yernar}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-21T16:10:15.360048" elapsed="0.010604"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T16:10:16.372261" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T16:10:15.370786" elapsed="1.001870"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-21T16:10:16.373690" level="INFO">Clicking element '//*[@id="logInModal"]/div/div/div[3]/button[2]'.</msg>
+<arg>${logInFormButton}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-21T16:10:16.373111" elapsed="0.076784"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T16:10:18.451496" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T16:10:16.450284" elapsed="2.001283"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${welcomeMessage}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-21T16:10:18.451661" elapsed="0.004597"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2025-11-21T16:10:18.459382" level="INFO">Element '//*[@id='nameofuser']' contains text 'Welcome YernarReal'.</msg>
+<arg>${welcomeMessage}</arg>
+<arg>Welcome ${login_yernar}</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2025-11-21T16:10:18.456332" elapsed="0.003089"/>
+</kw>
+<status status="PASS" start="2025-11-21T16:10:13.216835" elapsed="5.242639"/>
+</kw>
+<kw name="Add To Cart" owner="resources">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-21T16:10:18.459775" level="INFO">Clicking element 'xpath=//a[normalize-space(.)='Samsung galaxy s6']'.</msg>
+<arg>${phone}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-21T16:10:18.459704" elapsed="0.567115"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${addToCartButton}</arg>
+<arg>timeout=80</arg>
+<arg>error=addToCartButtonNotFound</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-21T16:10:19.027077" elapsed="0.633485"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-21T16:10:19.661362" level="INFO">Clicking element 'xpath=//a[normalize-space(.)='Add to cart']'.</msg>
+<arg>${addToCartButton}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-21T16:10:19.660931" elapsed="0.075967"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T16:10:22.740052" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T16:10:19.737286" elapsed="3.003058"/>
+</kw>
+<kw name="Alert Should Be Present" owner="SeleniumLibrary">
+<msg time="2025-11-21T16:10:22.741269" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>Product added.</arg>
+<doc>Verifies that an alert is present and by default, accepts it.</doc>
+<status status="PASS" start="2025-11-21T16:10:22.740847" elapsed="0.024403"/>
+</kw>
+<status status="PASS" start="2025-11-21T16:10:18.459589" elapsed="4.305814"/>
+</kw>
+<status status="PASS" start="2025-11-21T16:10:09.866150" elapsed="12.899524"/>
 </test>
 <kw name="Close Browser" owner="resources" type="TEARDOWN">
 <kw name="Close All Browsers" owner="SeleniumLibrary">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:01:27.917565" elapsed="0.000069"/>
+<status status="PASS" start="2025-11-21T16:10:22.766587" elapsed="0.350886"/>
 </kw>
-<kw name="Close All Browsers" owner="SeleniumLibrary">
-<doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:01:27.885779" elapsed="0.000104"/>
+<status status="PASS" start="2025-11-21T16:10:22.766377" elapsed="0.351164"/>
 </kw>
-<kw name="Close All Browsers" owner="SeleniumLibrary">
-<doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:01:27.972508" elapsed="0.000098"/>
-</kw>
-<status status="PASS" start="2025-11-21T12:01:27.917471" elapsed="0.000189"/>
-</kw>
-<status status="FAIL" start="2025-11-21T12:01:27.816000" elapsed="0.156000"/>
-</suite>
-<suite id="s1-s2" name="Log Out" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/log_out.robot">
-<test id="s1-s2-t1" name="LOG IN TEST" line="6">
-<kw name="Start Browser" owner="resources">
-<kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2025-11-21T12:02:28.373971" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
-<msg time="2025-11-21T12:02:28.426468" level="INFO">Cannot capture screenshot because no browser is open.</msg>
-<msg time="2025-11-21T12:02:28.426703" level="FAIL">AttributeError: 'WebDriver' object has no attribute 'session_id'</msg>
-<arg>${baseUrl}</arg>
-<doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="FAIL" start="2025-11-21T12:02:28.373871" elapsed="0.054570">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
-</kw>
-<kw name="Maximize Browser Window" owner="SeleniumLibrary">
-<doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2025-11-21T12:02:28.428677" elapsed="0.000036"/>
-</kw>
-<status status="FAIL" start="2025-11-21T12:02:28.373600" elapsed="0.055185">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
-</kw>
-<kw name="Log in" owner="resources">
-<status status="NOT RUN" start="2025-11-21T12:02:28.428924" elapsed="0.000033"/>
-</kw>
-<kw name="Log Out" owner="resources">
-<status status="NOT RUN" start="2025-11-21T12:02:28.429010" elapsed="0.000018"/>
-</kw>
-<status status="FAIL" start="2025-11-21T12:02:28.373287" elapsed="0.055824">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
-</test>
-<kw name="Close Browser" owner="resources" type="TEARDOWN">
-<kw name="Close All Browsers" owner="SeleniumLibrary">
-<doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:02:28.429526" elapsed="0.000085"/>
-</kw>
-<kw name="Close All Browsers" owner="SeleniumLibrary">
-<doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:02:28.486318" elapsed="0.000075"/>
-</kw>
-<kw name="Close All Browsers" owner="SeleniumLibrary">
-<doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:02:28.514270" elapsed="0.000075"/>
-</kw>
-<status status="PASS" start="2025-11-21T12:02:28.429416" elapsed="0.000224"/>
-</kw>
-<status status="FAIL" start="2025-11-21T12:02:28.359000" elapsed="0.155000"/>
-</suite>
-<suite id="s1-s3" name="Registration" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/registration.robot">
-<test id="s1-s3-t1" name="REGISTRATION TEST" line="6">
-<kw name="Start Browser" owner="resources">
-<kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2025-11-21T12:03:06.789138" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
-<msg time="2025-11-21T12:03:07.345244" level="INFO">Cannot capture screenshot because no browser is open.</msg>
-<msg time="2025-11-21T12:03:07.345786" level="FAIL">AttributeError: 'WebDriver' object has no attribute 'session_id'</msg>
-<arg>${baseUrl}</arg>
-<doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="FAIL" start="2025-11-21T12:03:06.789024" elapsed="0.561168">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
-</kw>
-<kw name="Maximize Browser Window" owner="SeleniumLibrary">
-<doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2025-11-21T12:03:07.350749" elapsed="0.000077"/>
-</kw>
-<status status="FAIL" start="2025-11-21T12:03:06.788724" elapsed="0.562290">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
-</kw>
-<kw name="Sign Up" owner="resources">
-<status status="NOT RUN" start="2025-11-21T12:03:07.351317" elapsed="0.000065"/>
-</kw>
-<status status="FAIL" start="2025-11-21T12:03:06.788362" elapsed="0.563217">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
-</test>
-<kw name="Close Browser" owner="resources" type="TEARDOWN">
-<kw name="Close All Browsers" owner="SeleniumLibrary">
-<doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:03:07.352556" elapsed="0.000178"/>
-</kw>
-<kw name="Close All Browsers" owner="SeleniumLibrary">
-<doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:03:06.844796" elapsed="0.000085"/>
-</kw>
-<kw name="Close All Browsers" owner="SeleniumLibrary">
-<doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-21T12:03:06.812340" elapsed="0.000087"/>
-</kw>
-<status status="PASS" start="2025-11-21T12:03:07.352319" elapsed="0.000480"/>
-</kw>
-<status status="FAIL" start="2025-11-21T12:03:06.742000" elapsed="0.596000"/>
-</suite>
-<doc>[https://pabot.org/?ref=log|Pabot] result from 9 executions.</doc>
-<status status="FAIL" start="2025-11-21T12:01:27.811000" elapsed="99.542000"/>
+<status status="PASS" start="2025-11-21T16:10:09.820689" elapsed="13.296873"/>
 </suite>
 <statistics>
 <total>
-<stat pass="0" fail="3" skip="0">All Tests</stat>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Tests" id="s1" pass="0" fail="3" skip="0">Tests</stat>
-<stat name="Log In" id="s1-s1" pass="0" fail="1" skip="0">Tests.Log In</stat>
-<stat name="Log Out" id="s1-s2" pass="0" fail="1" skip="0">Tests.Log Out</stat>
-<stat name="Registration" id="s1-s3" pass="0" fail="1" skip="0">Tests.Registration</stat>
+<stat name="Add To Cart" id="s1" pass="1" fail="0" skip="0">Add To Cart</stat>
 </suite>
 </statistics>
 <errors>

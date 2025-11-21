@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-11-21T12:01:27.810470" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/Users/nb0001916/PycharmProjects/YernarProject/tests">
+<suite id="s1-s1" name="Log In" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/log_in.robot">
+<test id="s1-s1-t1" name="LOG IN TEST" line="6">
+<kw name="Start Browser" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-21T12:01:27.831605" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
+<msg time="2025-11-21T12:01:27.882638" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-11-21T12:01:27.882915" level="FAIL">AttributeError: 'WebDriver' object has no attribute 'session_id'</msg>
+<arg>${baseUrl}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-11-21T12:01:27.831495" elapsed="0.053239">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2025-11-21T12:01:27.884993" elapsed="0.000033"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:01:27.831204" elapsed="0.053897">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Log in" owner="resources">
+<status status="NOT RUN" start="2025-11-21T12:01:27.885219" elapsed="0.000028"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:01:27.830832" elapsed="0.054503">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</test>
+<kw name="Close Browser" owner="resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:01:27.885779" elapsed="0.000104"/>
+</kw>
+<status status="PASS" start="2025-11-21T12:01:27.885663" elapsed="0.000250"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:01:27.816556" elapsed="0.069374"/>
+</suite>
+<status status="FAIL" start="2025-11-21T12:01:27.811835" elapsed="0.074338"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="1" skip="0">Tests</stat>
+<stat name="Log In" id="s1-s1" pass="0" fail="1" skip="0">Tests.Log In</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

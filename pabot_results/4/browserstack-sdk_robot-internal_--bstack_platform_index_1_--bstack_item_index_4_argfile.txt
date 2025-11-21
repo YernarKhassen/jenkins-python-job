@@ -1,0 +1,18 @@
+--suite Tests.Log Out
+--variable BSTACKDEFLOCALIDENTIFIER:
+--variable BSTACKPLATFORMINDEX:1
+--variable CALLER_ID:18a2f8e66395441199d054d1fd46d5b9
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:1
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:3
+--variable PABOTQUEUEINDEX:4
+--variable PABOTLASTLEVEL:Tests.Log Out.PABOT_noend
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--outputdir ./pabot_results/4
+--consolecolors off
+--consolemarkers off
+tests/

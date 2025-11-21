@@ -1,0 +1,33 @@
+2025-11-21T07:02:58Z [browserstack_sdk.__init__][INFO] - SDK run started with id: e4427275-6eeb-439e-9d6b-4edb698ce525
+2025-11-21T07:02:58Z [browserstack_sdk.__init__][INFO] - Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-11-21T07:03:06Z [browserstack_sdk.__init__][INFO] - Setting up for Browserstack, using framework: robot
+==============================================================================
+Tests                                                                         
+==============================================================================
+Tests.Registration                                                            
+==============================================================================
+REGISTRATION TEST                                                       
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  /Users/nb0001916/PycharmProjects/YernarProject/tests/registration.robot:6
+    T:  REGISTRATION TEST    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  /Users/nb0001916/PycharmProjects/YernarProject/tests/registration.robot:7
+      Start Browser    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  /Users/nb0001916/PycharmProjects/YernarProject/resources/resources.robot:8
+      Open Browser    ${baseUrl}
+      |  ${baseUrl} = https://www.demoblaze.com/ (str)
+______________________________________________________________________________
+| FAIL |
+AttributeError: 'WebDriver' object has no attribute 'session_id'
+------------------------------------------------------------------------------
+Tests.Registration                                                    | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  /Users/nb0001916/PycharmProjects/YernarProject/pabot_results/8/output.xml
+2025-11-21T07:03:06Z [browserstack_sdk.__init__][INFO] - Handling session close
+2025-11-21T07:03:06Z [browserstack_sdk.__init__][INFO] - All done!

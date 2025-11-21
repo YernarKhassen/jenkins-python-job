@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-11-21T12:02:28.354224" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/Users/nb0001916/PycharmProjects/YernarProject/tests">
+<suite id="s1-s1" name="Log Out" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/log_out.robot">
+<test id="s1-s1-t1" name="LOG IN TEST" line="6">
+<kw name="Start Browser" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-21T12:02:28.373971" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
+<msg time="2025-11-21T12:02:28.426468" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-11-21T12:02:28.426703" level="FAIL">AttributeError: 'WebDriver' object has no attribute 'session_id'</msg>
+<arg>${baseUrl}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-11-21T12:02:28.373871" elapsed="0.054570">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2025-11-21T12:02:28.428677" elapsed="0.000036"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:02:28.373600" elapsed="0.055185">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Log in" owner="resources">
+<status status="NOT RUN" start="2025-11-21T12:02:28.428924" elapsed="0.000033"/>
+</kw>
+<kw name="Log Out" owner="resources">
+<status status="NOT RUN" start="2025-11-21T12:02:28.429010" elapsed="0.000018"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:02:28.373287" elapsed="0.055824">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</test>
+<kw name="Close Browser" owner="resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:02:28.429526" elapsed="0.000085"/>
+</kw>
+<status status="PASS" start="2025-11-21T12:02:28.429416" elapsed="0.000224"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:02:28.359622" elapsed="0.070034"/>
+</suite>
+<status status="FAIL" start="2025-11-21T12:02:28.355213" elapsed="0.074665"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="1" skip="0">Tests</stat>
+<stat name="Log Out" id="s1-s1" pass="0" fail="1" skip="0">Tests.Log Out</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

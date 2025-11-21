@@ -1,0 +1,17 @@
+userName: yernarkhassen_ACvlWV
+accessKey: zDSmAgm1Ub2sjF2qwFmc
+platforms:
+  - os: Windows
+    osVersion: 10
+    browserName: Chrome
+    browserVersion: latest
+  - os: Windows
+    osVersion: 10
+    browserName: Firefox
+    browserVersion: latest
+  - os: OS X
+    osVersion: Monterey
+    browserName: Safari
+    browserVersion: latest
+parallelsPerPlatform: 1
+framework: robot

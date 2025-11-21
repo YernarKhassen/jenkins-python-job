@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Rebot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-11-21T12:03:07.569969" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/Users/nb0001916/PycharmProjects/YernarProject/tests">
+<suite id="s1-s1" name="Log In" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/log_in.robot">
+<test id="s1-s1-t1" name="LOG IN TEST" line="6">
+<kw name="Start Browser" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-21T12:01:27.860794" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
+<msg time="2025-11-21T12:01:27.915003" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-11-21T12:01:27.915204" level="FAIL">AttributeError: 'WebDriver' object has no attribute 'session_id'</msg>
+<arg>${baseUrl}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-11-21T12:01:27.860663" elapsed="0.056037">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2025-11-21T12:01:27.916928" elapsed="0.000027"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:01:27.860355" elapsed="0.056662">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Log in" owner="resources">
+<status status="NOT RUN" start="2025-11-21T12:01:27.917118" elapsed="0.000024"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:01:27.859948" elapsed="0.057265">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</test>
+<kw name="Close Browser" owner="resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:01:27.917565" elapsed="0.000069"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:01:27.885779" elapsed="0.000104"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:01:27.972508" elapsed="0.000098"/>
+</kw>
+<status status="PASS" start="2025-11-21T12:01:27.917471" elapsed="0.000189"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:01:27.816000" elapsed="0.156000"/>
+</suite>
+<suite id="s1-s2" name="Log Out" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/log_out.robot">
+<test id="s1-s2-t1" name="LOG IN TEST" line="6">
+<kw name="Start Browser" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-21T12:02:28.373971" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
+<msg time="2025-11-21T12:02:28.426468" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-11-21T12:02:28.426703" level="FAIL">AttributeError: 'WebDriver' object has no attribute 'session_id'</msg>
+<arg>${baseUrl}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-11-21T12:02:28.373871" elapsed="0.054570">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2025-11-21T12:02:28.428677" elapsed="0.000036"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:02:28.373600" elapsed="0.055185">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Log in" owner="resources">
+<status status="NOT RUN" start="2025-11-21T12:02:28.428924" elapsed="0.000033"/>
+</kw>
+<kw name="Log Out" owner="resources">
+<status status="NOT RUN" start="2025-11-21T12:02:28.429010" elapsed="0.000018"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:02:28.373287" elapsed="0.055824">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</test>
+<kw name="Close Browser" owner="resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:02:28.429526" elapsed="0.000085"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:02:28.486318" elapsed="0.000075"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:02:28.514270" elapsed="0.000075"/>
+</kw>
+<status status="PASS" start="2025-11-21T12:02:28.429416" elapsed="0.000224"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:02:28.359000" elapsed="0.155000"/>
+</suite>
+<suite id="s1-s3" name="Registration" source="/Users/nb0001916/PycharmProjects/YernarProject/tests/registration.robot">
+<test id="s1-s3-t1" name="REGISTRATION TEST" line="6">
+<kw name="Start Browser" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-21T12:03:06.789138" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/'.</msg>
+<msg time="2025-11-21T12:03:07.345244" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-11-21T12:03:07.345786" level="FAIL">AttributeError: 'WebDriver' object has no attribute 'session_id'</msg>
+<arg>${baseUrl}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-11-21T12:03:06.789024" elapsed="0.561168">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2025-11-21T12:03:07.350749" elapsed="0.000077"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:03:06.788724" elapsed="0.562290">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</kw>
+<kw name="Sign Up" owner="resources">
+<status status="NOT RUN" start="2025-11-21T12:03:07.351317" elapsed="0.000065"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:03:06.788362" elapsed="0.563217">AttributeError: 'WebDriver' object has no attribute 'session_id'</status>
+</test>
+<kw name="Close Browser" owner="resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:03:07.352556" elapsed="0.000178"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:03:06.844796" elapsed="0.000085"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-21T12:03:06.812340" elapsed="0.000087"/>
+</kw>
+<status status="PASS" start="2025-11-21T12:03:07.352319" elapsed="0.000480"/>
+</kw>
+<status status="FAIL" start="2025-11-21T12:03:06.742000" elapsed="0.596000"/>
+</suite>
+<doc>[https://pabot.org/?ref=log|Pabot] result from 9 executions.</doc>
+<status status="FAIL" start="2025-11-21T12:01:27.811000" elapsed="99.542000"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="3" skip="0">Tests</stat>
+<stat name="Log In" id="s1-s1" pass="0" fail="1" skip="0">Tests.Log In</stat>
+<stat name="Log Out" id="s1-s2" pass="0" fail="1" skip="0">Tests.Log Out</stat>
+<stat name="Registration" id="s1-s3" pass="0" fail="1" skip="0">Tests.Registration</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
